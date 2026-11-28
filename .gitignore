@@ -1,0 +1,11 @@
+node_modules/
+dist/
+src/generated/
+.tools/
+.cache/
+.sites-runtime/
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example

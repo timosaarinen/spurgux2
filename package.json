@@ -1,0 +1,24 @@
+{
+  "name": "spurgux2",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An independent ASCII browser game set in Helsinki.",
+  "license": "MIT",
+  "type": "module",
+  "packageManager": "bun@1.4.5",
+  "scripts": {
+    "dev": "node scripts/build-wasm.mjs && vite --host 0.0.0.0",
+    "build:wasm": "node scripts/build-wasm.mjs",
+    "check": "tsc --noEmit",
+    "build": "node scripts/build-wasm.mjs && tsc --noEmit && vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "test:core": "node scripts/test-core.mjs",
+    "test:wasm": "node scripts/build-wasm.mjs && node --test tests/wasm.test.mjs",
+    "test:persistence": "node scripts/build-wasm.mjs && bun test tests/persistence.test.ts"
+  },
+  "devDependencies": {
+    "vite": "8.4.0",
+    "typescript": "7.0.2",
+    "@types/node": "24.10.1"
+  }
+}
